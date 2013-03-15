@@ -1,6 +1,6 @@
 SMASH is a temporary solution to JavaScript’s lack of native modules. There are [lots of alternative module implementations](https://github.com/umdjs/umd) as we await the standardization and adoption of [ES6 modules](http://wiki.ecmascript.org/doku.php?id=harmony:modules); depending on your needs, those other solutions might be better-suited for you.
 
-I wrote SMASH because I was already concatenating files for D3, and with a bit of metadata in the way of import statements, it was a small step to achieve the file-savings of minimal custom bundles. In the example described below, the minified library was reduced from 176K to 72K, a reduction of 60%!
+I wrote SMASH because I was already concatenating files for D3, and with a bit of metadata in the way of import statements, it was a small step to achieve the file-savings of minimal custom bundles. In the example described below, the minified library was reduced from 176K to 72K, down 60%!
 
 In the long term, I think [Browserify](http://browserify.org/) and Node.js-style `require` is probably the right solution, though refactoring code that uses "package-private" style sharing of internal variables to strict modules is tedious and adds [a bit of overhead](https://github.com/substack/node-browserify/issues/296). The [ES6 Module Transpiler](http://corner.squareup.com/2013/02/es6-module-transpiler.html) is also appealing, though unlike Browserify, ES6 would require an additional shim to use in Node.js; as far as I can tell, `node --harmony_modules` doesn’t support the current ES6 modules proposal.
 
