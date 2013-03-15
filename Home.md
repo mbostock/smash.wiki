@@ -51,7 +51,7 @@ LIBRARY_FILES = \
 	node_modules/queue-async/queue.js
 ```
 
-D3 needs to be wrapped in it’s start.js and end.js files to compile correctly. (Perhaps smash will use an *exports* variable in the future.)
+D3 needs to be wrapped in its start.js and end.js files to compile correctly. (Perhaps smash will use an *exports* variable in the future.)
 
 Then, add a rule for building lib.js by smashing together these files and then minifying them:
 
