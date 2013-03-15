@@ -6,7 +6,7 @@ First, use [NPM](https://npmjs.org/) to install the various modules you need. (I
 npm install d3 topojson queue-async smash uglify-js
 ```
 
-You can instead put this in a package.json and `npm install`:
+Or you can put this in a package.json and `npm install`:
 
 ```json
 {
