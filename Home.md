@@ -1,6 +1,6 @@
-Say you’re making something with [D3](http://d3js.org), [TopoJSON](https://github.com/mbostock/topojson) and [Queue](https://github.com/mbostock/queue). Here’s how to [SMASH](https://github.com/mbostock/smash) together a minimal JavaScript library bundle with only the parts you need.
+Say you’re making something with [D3](http://d3js.org), [TopoJSON](https://github.com/mbostock/topojson) and [Queue](https://github.com/mbostock/queue). Here’s how to **smash** together a minimal JavaScript library bundle with only the parts you need.
 
-First, use [NPM](https://npmjs.org/) to install the various modules you need. (If you don’t have `npm` installed already, you can use [Homebrew](http://mxcl.github.com/homebrew/) or the [official installer](http://nodejs.org/).) In addition to the modules mentioned above, you'll need the `smash` and `uglify-js` modules:
+First, use [NPM](https://npmjs.org/) to install the various modules you need. (If you don’t have `npm` installed already, you can use [Homebrew](http://mxcl.github.com/homebrew/) or the [official installer](http://nodejs.org/).) In addition to the modules mentioned above, you'll need the [SMASH](https://github.com/mbostock/smash) and [UglifyJS](https://github.com/mishoo/UglifyJS2) modules:
 
 ```bash
 npm install d3 topojson queue-async smash uglify-js
