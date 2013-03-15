@@ -57,9 +57,7 @@ Then, add a rule for building lib.js by smashing together these files and then m
 
 ```Makefile
 lib.js: $(LIBRARY_FILES)
-	node_modules/.bin/smash $(LIBRARY_FILES) > $@.tmp
-	node_modules/.bin/uglifyjs $@.tmp -c -m -o $@
-	@rm $@.tmp
+	node_modules/.bin/smash $(LIBRARY_FILES) | node_modules/.bin/uglifyjs - -c -m -o $@
 ```
 
 To run the rule, type this into the terminal:
