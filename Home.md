@@ -19,8 +19,8 @@ Or you can put this in a package.json and `npm install`:
   "dependencies": {
     "d3": "3",
     "queue-async": "1",
-    "smash": "0.0",
-    "topojson": "0.0",
+    "smash": "0",
+    "topojson": "1",
     "uglify-js": "2"
   }
 }
