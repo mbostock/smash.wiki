@@ -50,7 +50,7 @@ LIBRARY_FILES = \
 
 D3 needs to be wrapped in its start.js and end.js files to compile correctly. (Perhaps smash will use an *exports* variable in the future.)
 
-You may also want to include compat/index.js for cross-browser compatibility.
+You can optionally include compat/index.js to include browser compatibility modules.
 
 Then, add a rule for building lib.js by smashing together these files and then minifying them:
 
